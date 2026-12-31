@@ -34,27 +34,3 @@ The guide covers:
 
 The scenario uses a fictional application. No customer data or claimed customer incident is included.
 
-## Suggested LinkedIn introduction
-
-I’m currently designing and developing a lab solution that combines Microsoft Graph, Copilot Studio, and Intune Remediations to investigate failed application deployments and execute approved recovery actions.
-
-The focus is the full workflow: detect a failure, gather evidence, select a permitted fix, and verify the application recovered—with separate security controls governing execution.
-
-I’m documenting the architecture, security considerations, and lab validation steps as the project develops. This is work in progress, not a production-ready solution.
-
-Follow the technical guide: **insert the published repository or guide URL here**.
-
-## Publishing this documentation
-
-Upload this folder to your chosen Git repository, keeping `README.md` and the `docs` folder together. The guide link above will work on GitHub and other Markdown-capable repository hosts.
-
-For GitHub, after publishing, open `docs/implementation-guide.md` and copy its browser URL for your LinkedIn post. A typical URL has this shape:
-
-```text
-https://github.com/<account>/<repository>/blob/<branch>/docs/implementation-guide.md
-```
-
-This is a URL template, not an existing published link. Replace all placeholders with your actual repository values.
-
-Before publishing future implementation files, exclude credentials, tenant exports, raw endpoint logs, sensitive screenshots, and real device or user identifiers. Commit sanitized synthetic examples and redacted test evidence instead.
-
